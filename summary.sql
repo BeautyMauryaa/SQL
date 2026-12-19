@@ -17,6 +17,15 @@ CREATE TABLE order(
     FOREIGN KEY(user_id) REFERENCES user(user_id)
 )
 
+
+-- execution order: FROM -> WHERE -> SELECT -> DISTINCT -> ORDER BY -> LIMIT
+-- writing order: SELECT -> DISTINCT -> FROM -> WHERE -> ORDER BY -> LIMIT
+
+-- DISTINCT -> REMOVES DUPLICATES ROWS FROM THE OUTPUT
+-- LIKE -> perform pattern matching on string using wildcard(% for zero or more char) and (_ for a single char)
+-- BETWEEN -> BETWEEN INDIVIDUAL RANGE 
+
+
 -- foundation:
 -- selct, distinct, where, order by, limit
 -- filtering operation: IN, BETWEEN, LIKE, ISNULL/IS NOT NULL, 

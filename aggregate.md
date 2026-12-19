@@ -37,9 +37,6 @@ GROUP BY user_id
 HAVING SUM(amount) > 1000;
 
 
-
-
-
 ### DIFF BTW WHERE AND HAVING
 - Filters individual rows
 -	Filters groups

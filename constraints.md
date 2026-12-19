@@ -1,5 +1,4 @@
 ## constraints:
-
 - rules applied to table column to control what kind of data can be stored in a database
 
 1. NOT NULL Constraint :
