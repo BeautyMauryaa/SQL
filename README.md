@@ -1,30 +1,26 @@
 # SQL for Backend Developers
 
-A structured, interview-oriented SQL learning repository focused on backend development.
+Learning SQL for backend work and interviews, using PostgreSQL.
 
-## Topics Covered
+## Topics
 
-- SQL Fundamentals
-- SQL Commands and Constraints
-- Keys and Relationships
-- SQL Queries and Joins
-- Aggregate Functions and Subqueries
-- Database Normalization
-- Indexing and Query Optimization
-- Transactions and ACID Properties
-- SQL Injection Prevention
-- Practical SQL Coding Problems
+- [ ] Fundamentals, commands and constraints
+- [ ] Keys and relationships
+- [ ] Queries and joins
+- [ ] Aggregate functions and subqueries
+- [ ] CTEs and window functions
+- [ ] Normalization
+- [ ] Indexing and query optimization
+- [ ] Transactions and ACID
+- [ ] SQL injection prevention
 
-## Learning Approach
+## How I learn each topic
 
-Each topic includes:
-- Conceptual explanations
-- Interview questions and answers
-- Practical SQL examples
-- Tricky interview questions
-- Hands-on coding exercises
-- Real-world backend use cases
+1. Understand the concept in my own words.
+2. Write and run queries.
+3. Solve practice problems.
+4. Note interview questions and mistakes.
 
 ## Goal
 
-To develop strong SQL fundamentals and practical database knowledge required for Backend Developer roles and technical interviews.
+Build strong SQL and database fundamentals for backend developer roles.
